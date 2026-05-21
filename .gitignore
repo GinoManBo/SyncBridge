@@ -1,0 +1,35 @@
+# Flutter/Dart
+.dart_tool/
+build/
+*.iml
+*.apk
+*.aab
+*.ipa
+*.so
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Android
+android/app/key.properties
+android/.gradle/
+android/local.properties
+
+# iOS
+ios/Flutter/Generated.xcconfig
+ios/Flutter/App.framework/
+ios/Flutter/Flutter.framework/
+ios/Flutter/flutter_assets/
+
+# Linux
+linux/flutter/ephemeral/
+
+# Env
+.env
